@@ -70,4 +70,5 @@ custom_fields:
   default: 24
   placeholder: 1
 name: Adafruit IO
+description: Chart sensor data from an Adafruit IO feed
 refresh_interval: 15
